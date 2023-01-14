@@ -1,0 +1,6 @@
+![0-first_9_tasks jpg](https://user-images.githubusercontent.com/50323942/212442821-a35bf96a-5d20-4428-b3e1-2af56dbc9231.jpg)
+![0-first_9_tasks png](https://user-images.githubusercontent.com/50323942/212442841-5b2f7ee6-d600-4e51-8af8-249ae85fe540.jpg)
+![1-next_9_tasks jpg](https://user-images.githubusercontent.com/50323942/212442846-8e8ea2d1-40f6-4fa6-aac2-a28a0eec4660.jpg)
+![1-next_9_tasks png](https://user-images.githubusercontent.com/50323942/212442848-157cdd0a-1210-49b2-a32e-4e40cb2b7910.jpg)
+![2-next_9_tasks jpg](https://user-images.githubusercontent.com/50323942/212442849-d3aebffe-010c-474e-8207-60abe541a238.jpg)
+![2-next_9_tasks png](https://user-images.githubusercontent.com/50323942/212442851-6caf861d-8d0f-4611-bbc8-faf83984813a.jpg)
